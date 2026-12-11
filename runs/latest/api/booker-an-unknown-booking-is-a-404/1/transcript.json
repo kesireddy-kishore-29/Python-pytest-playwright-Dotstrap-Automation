@@ -1,0 +1,33 @@
+[
+  {
+    "target": "restful-booker",
+    "method": "GET",
+    "url": "https://restful-booker.herokuapp.com/booking/999999999",
+    "request_headers": {
+      "User-Agent": "python-requests/2.34.2",
+      "Accept-Encoding": "gzip, deflate",
+      "Accept": "application/json",
+      "Connection": "keep-alive",
+      "X-Correlation-ID": "7755a389-3c53-434d-ab87-28e1b4abd839"
+    },
+    "request_body": null,
+    "status": 404,
+    "response_headers": {
+      "Content-Length": "9",
+      "Content-Type": "text/plain; charset=utf-8",
+      "Date": "Fri, 11 Dec 2026 19:57:02 GMT",
+      "Etag": "W/\"9-0gXL1ngzMqISxa6S1zx3F4wtLyg\"",
+      "Nel": "[policy not stored]",
+      "Report-To": "[policy not stored]",
+      "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=jpkLtZ%2Bz6GWdhz98C088xH2fALvW5Sfu%2Bdc0JN34c3w%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797019022\"",
+      "Server": "Heroku",
+      "Via": "1.1 heroku-router",
+      "X-Powered-By": "Express"
+    },
+    "response_body": "Not Found",
+    "duration_ms": 337.9,
+    "correlation_id": "7755a389-3c53-434d-ab87-28e1b4abd839",
+    "started_at": "2026-12-11T19:57:02.205452+00:00",
+    "error": null
+  }
+]
