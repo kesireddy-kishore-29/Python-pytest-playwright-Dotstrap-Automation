@@ -1,0 +1,38 @@
+[
+  {
+    "target": "restful-booker",
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/auth",
+    "request_headers": {
+      "User-Agent": "python-requests/2.34.2",
+      "Accept-Encoding": "gzip, deflate",
+      "Accept": "application/json",
+      "Connection": "keep-alive",
+      "X-Correlation-ID": "29fcd2f1-19cf-4604-9194-321ba3bd85ac"
+    },
+    "request_body": {
+      "username": "admin",
+      "password": "****"
+    },
+    "status": 200,
+    "response_headers": {
+      "Content-Length": "28",
+      "Content-Type": "application/json; charset=utf-8",
+      "Date": "Sat, 19 Dec 2026 09:30:43 GMT",
+      "Etag": "W/\"1c-J3EiwfZwVQjKTKvpvazUfTni8fI\"",
+      "Nel": "[policy not stored]",
+      "Report-To": "[policy not stored]",
+      "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=xYa4T3sh0kuboP4Zc2%2BYtCBqy094puvOhxTl4qz7ghk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797672643\"",
+      "Server": "Heroku",
+      "Via": "1.1 heroku-router",
+      "X-Powered-By": "Express"
+    },
+    "response_body": {
+      "reason": "Bad credentials"
+    },
+    "duration_ms": 147.8,
+    "correlation_id": "29fcd2f1-19cf-4604-9194-321ba3bd85ac",
+    "started_at": "2026-12-19T09:30:43.235718+00:00",
+    "error": null
+  }
+]
